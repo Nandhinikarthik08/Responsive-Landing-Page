@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow | To-Do App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+
+        <header>
+            <div class="logo">✦ TaskFlow</div>
+            <p class="tagline">Make today productive.</p>
+        </header>
+
+        <main class="todo-card">
+
+            <div class="welcome">
+                <div>
+                    <p class="eyebrow">YOUR PERSONAL SPACE</p>
+                    <h1>My Tasks</h1>
+                    <p class="subtitle">Small steps. Big achievements.</p>
+                </div>
+                <div class="emoji">✨</div>
+            </div>
+
+            <div class="stats">
+                <div class="stat-box">
+                    <span id="total-count">0</span>
+                    <p>Total Tasks</p>
+                </div>
+                <div class="stat-box">
+                    <span id="completed-count">0</span>
+                    <p>Completed</p>
+                </div>
+                <div class="stat-box">
+                    <span id="pending-count">0</span>
+                    <p>Pending</p>
+                </div>
+            </div>
+
+            <form id="task-form" class="input-area">
+                <input
+                    type="text"
+                    id="task-input"
+                    placeholder="What needs to be done?"
+                    autocomplete="off"
+                >
+                <button type="submit">+ Add Task</button>
+            </form>
+
+            <div class="filter-area">
+                <div class="filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="active">Active</button>
+                    <button class="filter-btn" data-filter="completed">Completed</button>
+                </div>
+
+                <button id="clear-completed" class="clear-btn">
+                    Clear completed
+                </button>
+            </div>
+
+            <ul id="task-list"></ul>
+
+            <p id="empty-message" class="empty-message">
+                🌱 No tasks yet. Add your first task!
+            </p>
+
+            <footer>
+                <span>Made with focus & creativity ♡</span>
+                <span>TaskFlow © 2026</span>
+            </footer>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
